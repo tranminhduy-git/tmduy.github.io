@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I'm an MSc Student in Pharmaceutical Sciences at Keimyung University in South Korea, where I work as a Research Assistant in the Nano-Biopharmaceutics Lab led by [__Prof. Soyeun Park__](https://orcid.org/0000-0003-3989-9079). The goal of my research is to develop nano-drug delivery systems to overcome the blood-brain barrier for brain disease treatments, with a particular focus on using lipid nanoparticles for delivery nucleic acids and small molecules for Pakinson's disease.
+I'm an MSc Student in Pharmaceutical Sciences at Keimyung University in South Korea, where I work as a Research Assistant in the Nano-Biopharmaceutics Lab led by [__Prof. Soyeun Park__](https://orcid.org/0000-0003-3989-9079). The goal of my research is to develop nano-drug delivery systems to overcome the blood-brain barrier for brain disease treatments, with a particular focus on using lipid nanoparticles for the delivery of nucleic acids and small molecules for Pakinson's disease treatment.
 
 
 Prior to my Master, I earned my Bachelor's degree in Pharmacy from University of Medicine and Pharmacy at Ho Chi Minh City in Vietnam, where I was trained in molecular biology skills and techniques at the Department of Microbiology and Parasitology. My graduation thesis focused on evaluating the gut microbiome diversity under the effect of Vietnamese herbal extracts by applying flow cytometry.
